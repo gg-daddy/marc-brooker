@@ -141,3 +141,5 @@
 113. "I'm please to announce that, working with AI, I have developed an O(log N) algorithm for factoring prime numbers." (2026)
 114. "I am in this photo, and I don’t like it." (2026)
 115. "I enjoyed having a picture of UCT (@UCT_news), the world's most beautiful university campus, in the re:Invent developer keynote." (2026)
+116. "I don't entirely love this spec format. Was trying to keep it human-readable, while being precise enough for the task." (2026)
+117. "Yes! Making assumptions like this explicit is super valuable." (2026)
