@@ -143,3 +143,6 @@
 115. "I enjoyed having a picture of UCT (@UCT_news), the world's most beautiful university campus, in the re:Invent developer keynote." (2026)
 116. "I don't entirely love this spec format. Was trying to keep it human-readable, while being precise enough for the task." (2026)
 117. "Yes! Making assumptions like this explicit is super valuable." (2026)
+118. "No, cancellation safety was never on the list. It should have been, but both me and Claude missed it in the set of concerns." (2026)
+119. "Ephyra looks cool! Hill climbing to rare states is a good idea." (2026)
+120. "It didn't end up finding any new bugs in my code, but in general I like the approach." (2026)
