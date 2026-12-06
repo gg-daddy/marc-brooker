@@ -146,3 +146,6 @@
 118. "No, cancellation safety was never on the list. It should have been, but both me and Claude missed it in the set of concerns." (2026)
 119. "Ephyra looks cool! Hill climbing to rare states is a good idea." (2026)
 120. "It didn't end up finding any new bugs in my code, but in general I like the approach." (2026)
+121. "#11, fork() safety, is an embarrassing miss because I've written papers on this topic." (2026)
+122. "It's very nice to see this explosion in innovation in bug finding tools (and how good they are at finding hard bugs)." (2026)
+123. "Forcing the agent to reflect on why these bugs are being missed" (2026)
