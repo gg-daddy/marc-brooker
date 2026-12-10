@@ -153,3 +153,5 @@
 125. "It's very nice to see this explosion in innovation in bug finding tools (and how good they are at finding hard bugs)." (2026)
 126. "Forcing the agent to reflect on why these bugs are being missed" (2026)
 127. "And no, this is not *only* a transparent attempt to nerd snipe people into showing off their cool bug finding tools." (2026)
+128. "Saying "proof" when we don't mean it isn't helping anybody." (2026)
+129. "But between "model checked with TLA+" and "model checked with P"?" (2026)
