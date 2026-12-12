@@ -156,3 +156,4 @@
 128. "Saying "proof" when we don't mean it isn't helping anybody." (2026)
 129. "But between "model checked with TLA+" and "model checked with P"?" (2026)
 130. "That seems to be robust across a wide range of tools, and a wide range of code bases." (2026)
+131. "Left that WHERE clause off an UPDATE? Accidentally dropped a table?" (2026)
