@@ -157,3 +157,4 @@
 129. "But between "model checked with TLA+" and "model checked with P"?" (2026)
 130. "That seems to be robust across a wide range of tools, and a wide range of code bases." (2026)
 131. "Left that WHERE clause off an UPDATE? Accidentally dropped a table?" (2026)
+132. "The answer is pretty simple: it lets you decide where on the cost/accuracy pareto frontier you want to be." (2026)
