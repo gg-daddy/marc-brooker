@@ -158,3 +158,5 @@
 130. "That seems to be robust across a wide range of tools, and a wide range of code bases." (2026)
 131. "Left that WHERE clause off an UPDATE? Accidentally dropped a table?" (2026)
 132. "The answer is pretty simple: it lets you decide where on the cost/accuracy pareto frontier you want to be." (2026)
+133. "Proofs can check that!" (2026)
+134. "What would it be like to live with great phase resolution and no meaningful angular resolution, rather than the other way round?" (2026)
