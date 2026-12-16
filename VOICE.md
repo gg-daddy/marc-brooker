@@ -160,3 +160,5 @@
 132. "The answer is pretty simple: it lets you decide where on the cost/accuracy pareto frontier you want to be." (2026)
 133. "Proofs can check that!" (2026)
 134. "What would it be like to live with great phase resolution and no meaningful angular resolution, rather than the other way round?" (2026)
+135. "Far from a gotcha, this kind of thing is a great illustration of what's broken about our current world of docs and informal specs, and what's very quickly getting fixed across the ecosystem." (2026)
+136. "Instead of a man page, have a formal description of what fsync means." (2026)
