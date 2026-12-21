@@ -164,3 +164,5 @@
 136. "Instead of a man page, have a formal description of what fsync means." (2026)
 137. "Fuzzing, verification, and model checking are all useful tools, of course." (2026)
 138. "Every damn time" (2026)
+139. "Nice overview of the Specular paper from Murat." (2026)
+140. "Good blog! We can say more about this in the next paper, but we have robust detection." (2026)
