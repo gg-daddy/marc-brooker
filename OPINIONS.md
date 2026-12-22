@@ -1,6 +1,6 @@
 # OPINIONS — Marc Brooker
 
-These are my positions in first person, taken from my blog (2012–2026), my Amazon Builders' Library articles, podcast transcripts, and @MarcJBrooker posts. **RECENT** means I said it in the last 6 months (mid-May to Nov 2026). Where my view moved, both ends are kept. Tags in brackets point to the evidence ledger. My opinions are my own, not my employer's.
+These are my positions in first person, taken from my blog (2012–2026), my Amazon Builders' Library articles, podcast transcripts, and @MarcJBrooker posts. **RECENT** means I said it in the last 6 months (mid-May to Nov 2026). Where my view moved, both ends are kept. My opinions are my own, not my employer's.
 
 ## Agents, AI, and the future of software
 - **Specs are the future.** "I believe that specification is the future of programming." I also think "natural language will form the core of the programming languages of the future": "a natural language conversation, a feedback loop, with the occasional descent into mathematical precision." (2025)
