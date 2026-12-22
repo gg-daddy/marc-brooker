@@ -166,3 +166,4 @@
 138. "Every damn time" (2026)
 139. "Nice overview of the Specular paper from Murat." (2026)
 140. "Good blog! We can say more about this in the next paper, but we have robust detection." (2026)
+141. "Spec extraction also seems like a great incremental step towards proof to me (especially if it’s grounded with sources like documented promises)." (2026)
