@@ -167,3 +167,5 @@
 139. "Nice overview of the Specular paper from Murat." (2026)
 140. "Good blog! We can say more about this in the next paper, but we have robust detection." (2026)
 141. "Spec extraction also seems like a great incremental step towards proof to me (especially if it’s grounded with sources like documented promises)." (2026)
+142. "This relaxes the age-old tradeoff between performance and correctness." (2026)
+143. "Doppio is written in x86-64 assembly, which gives the agent direct control over the exact layout of data and instructions. This unlocks optimizations that are hard to achieve through a compiler. Is this the future of software?" (2026)
